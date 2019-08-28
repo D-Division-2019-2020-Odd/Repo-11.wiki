@@ -7,6 +7,6 @@ A bottle cap seals the top opening of a bottle. A cap is typically colourfully d
  
  A home foods outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping.
 
-
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/bottle.jfif)
 
 [bottle capping](https://www.youtube.com/watch?v=Z68ClAJeXmg)
