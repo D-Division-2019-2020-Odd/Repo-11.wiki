@@ -7,6 +7,4 @@
 
 ![bottle capping machine](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/bottle%20capping.jfif)
 
-[bottle capping video](https://www.youtube.com/watch?v=JdXzMI1PXcs&feature=youtu.be) 
-
 [bottle capping](https://www.youtube.com/watch?v=Z68ClAJeXmg)
