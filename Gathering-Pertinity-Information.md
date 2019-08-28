@@ -9,4 +9,4 @@ A bottle cap seals the top opening of a bottle. A cap is typically colourfully d
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/bottle.jfif)
 
-[bottle capping](https://www.youtube.com/watch?v=Z68ClAJeXmg)
+[bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
