@@ -1,6 +1,6 @@
 # BOTTLE CAPPING
 
-A bottle cap seals the top opening of a bottle. A cap is typically colourfully decorated with the logo of the brand of beverage. Plastic caps are used for plastic bottles, while metal with plastic backing is used for glass; the metal is usually steel. Plastic caps may have a pour spout. Flip-Top caps like Flapper closures provide controlled dispensing of dry products. Caps for plastic bottles are often made of a different type of plastic from the bottle.
+A bottle cap seals the top opening of a bottle. A cap is typically colourfully decorated with the logo of the brand of beverage. This kind of machine automatically tightens the caps present over the bottle and help for protecting soft drinks. This helps to carry bottles easily from one place to another.Plastic caps are used for plastic bottles, while metal with plastic backing is used for glass; the metal is usually steel. Plastic caps may have a pour spout. Flip-Top caps like Flapper closures provide controlled dispensing of dry products. Caps for plastic bottles are often made of a different type of plastic from the bottle.
 
 
 ### NEED STATEMENT -
@@ -8,5 +8,10 @@ A bottle cap seals the top opening of a bottle. A cap is typically colourfully d
  A home foods outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping.
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/bottle.jfif)
+
+Semi-Automatic Portable Capping Machines
+For small shops, semi-automatic portable bottle cappers may be the best choice.  These machines can be manufactured to work with a conveyor system, but still require the operator of the machine to place caps on the bottle prior to the sealing process.    
+
+Portable capping machines can be turned into automatic bottle cappers with some modification to the control panel and a cap delivery system, such as an elevator or a vibratory bowl. 
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
