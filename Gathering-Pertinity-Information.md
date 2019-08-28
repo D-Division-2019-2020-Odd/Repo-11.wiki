@@ -9,10 +9,14 @@ A bottle cap seals the top opening of a bottle. A cap is typically colourfully d
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/bottle.jfif)
 
-Semi-Automatic Portable Capping Machines
+**Semi-Automatic Portable Capping Machines**
 
 For small shops, semi-automatic portable bottle cappers may be the best choice.  These machines can be manufactured to work with a conveyor system, but still require the operator of the machine to place caps on the bottle prior to the sealing process.    
-
 Portable capping machines can be turned into automatic bottle cappers with some modification to the control panel and a cap delivery system, such as an elevator or a vibratory bowl. 
+
+**Electrical components:**
+
+ 1] Arduino
+ 2] 
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
