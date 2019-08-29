@@ -1,4 +1,4 @@
-# BOTTLE CAPPING
+### # BOTTLE CAPPING
 
 A bottle cap seals the top opening of a bottle. A cap is typically colourfully decorated with the logo of the brand of beverage. This kind of machine automatically tightens the caps present over the bottle and help for protecting soft drinks. This helps to carry bottles easily from one place to another.Plastic caps are used for plastic bottles, while metal with plastic backing is used for glass; the metal is usually steel. Plastic caps may have a pour spout. Flip-Top caps like Flapper closures provide controlled dispensing of dry products. Caps for plastic bottles are often made of a different type of plastic from the bottle.
 
@@ -26,6 +26,10 @@ Portable capping machines can be turned into automatic bottle cappers with some 
 
  5] Resistors.. etc
 
+  
+ ### ARDUINO BOARD
+
+Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
  
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
