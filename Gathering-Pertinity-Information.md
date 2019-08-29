@@ -17,6 +17,15 @@ Portable capping machines can be turned into automatic bottle cappers with some 
 **Electrical components:**
 
  1] Arduino
- 2] 
+
+ 2] Servo motors
+
+ 3] Stepper motors
+
+ 4] Gear motors 
+
+ 5] Resistors.. etc
+
+ 
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
