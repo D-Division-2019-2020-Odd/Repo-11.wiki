@@ -38,6 +38,8 @@ Arduino is an open-source platform used for building electronics projects. Ardui
 
  A simple electric motor, controlled with the help of servomechanism. If the motor as a controlled device, associated with servomechanism is DC motor, then it is commonly known DC Servo Motor. If AC operates the controlled motor, it is called AC Servo Motor. The servo motor is usually a simple DC motor controlled for specific angular rotation with the help of additional servomechanism.The main reason behind using a servo is that it provides angular precision, i.e. it will only rotate as much we want and then stop and wait for next signal to take further action.
 
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/servo.jfif)
+
  
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
