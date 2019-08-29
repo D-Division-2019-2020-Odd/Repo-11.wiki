@@ -31,6 +31,8 @@ Portable capping machines can be turned into automatic bottle cappers with some 
 
 Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
 
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/515b4656ce395f8a38000000.png)
+
 
   ### SERVO MOTOR
 
