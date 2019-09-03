@@ -47,6 +47,9 @@ Stepper motors are DC motors that move in discrete steps. They have multiple coi
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/download.jfif)
 
+### GEAR MOTORS
+A gearmotor delivers high torque at low horsepower or low speed. The speed specifications for these motors are normal speed and stall-speed torque. These motors use gears, typically assembled as a gearbox, to reduce speed, which makes more torque available. Gearmotors are most often used in applications that need a lot of force to move heavy objects.
+
  
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
