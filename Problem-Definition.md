@@ -11,6 +11,7 @@
  | 6|Should machine detect bottle?| Yes|
  | 7|Who should be able to use the machine?| Any one should be able to use it|
  | 8|Should the machine be portable or not?| Yes it should be portable|
+ | 9|Weight of the machine?| less than 3kg|
  | 9|Overall budget of the machine?| <4000| 
 
 ### Objectivies
@@ -21,7 +22,7 @@
    |**Portable**|0|-|0|0|0|0|
    |**Userfriendly**|0|1|-|0|1|2|
    |**Automatic**|0|1|1|-|1|3|
-   |**Hygiene**|0|0|1|1|2|
+   |**Hygiene**|0|0|1|1|-|2|
 
 ### Scorewise arrangement
 
@@ -32,4 +33,13 @@
   5) Portable
 ### Problem definition 1:
  
-   Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine should be quite portable and must be userfriendly.
+   Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine that is designed should be hygiene.  Machine should be userfriendly and it is designed in such a way that it should be portable enough.
+
+### Constraints:
+ |SR NO.|Constraints|
+ |------|-----------|
+ |1| Design of the machine should be in the size not more than 2ftx2ftx2ft|
+ |2| Designed only for 1lit bottle|
+ |3| Capping of bottle should not exceed more than a minute|
+ |4| Machine should weigh less than 3kg|
+ |5| budget of design should not exceed more than 4000rs|
