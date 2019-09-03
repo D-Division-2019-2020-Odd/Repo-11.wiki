@@ -22,4 +22,9 @@
    |**Userfriendly**|0|0|-|0|0|
    |**Automatic**|0|0|1|-|1|
 
-###  
+### Rankwise arrangement
+
+  1) Stable
+  2) Portable
+  3) Automatic
+  4) Userfriendly
