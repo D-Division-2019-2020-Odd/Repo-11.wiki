@@ -55,7 +55,9 @@ A gearmotor delivers high torque at low horsepower or low speed. The speed speci
 
 The resistor is a passive electrical component to create resistance in the flow of electric current. In almost all electrical networks and electronic circuits they can be found. The resistance is measured in ohms. An ohm is the resistance that occurs when a current of one ampere passes through a resistor with a one volt drop across its terminals.
 
-Read more http://www.resistorguide.com/what-is-a-resistor/
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/resisitors.jfif)
+
+
  
 
 [bottle capping link](https://www.youtube.com/watch?v=Z68ClAJeXmg)
