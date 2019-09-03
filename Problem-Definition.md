@@ -15,16 +15,21 @@
 
 ### Objectivies
 
-   | Objectives| Stable| Portable| Userfriendly| Automatic|Rank| 
-   |-----------|-------|---------|-------------|----------|-----|
-   |**Stable**|-|1|1|1|3|
-   |**Portable**|0|-|1|1|2|
-   |**Userfriendly**|0|0|-|0|0|
-   |**Automatic**|0|0|1|-|1|
+   | Objectives| Stable| Portable| Userfriendly| Automatic|Hygiene|Score| 
+   |-----------|-------|---------|-------------|----------|------|-----|
+   |**Stable**|-|1|1|1|1|4|
+   |**Portable**|0|-|0|0|0|0|
+   |**Userfriendly**|0|1|-|0|1|2|
+   |**Automatic**|0|1|1|-|1|3|
+   |**Hygiene**
 
-### Rankwise arrangement
+### Scorewise arrangement
 
   1) Stable
-  2) Portable
-  3) Automatic
+  2) Automatic
+  3) Hygiene
   4) Userfriendly
+  5) Portable
+### Problem definition 1:
+ 
+   Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine should be quite portable and must be userfriendly.
