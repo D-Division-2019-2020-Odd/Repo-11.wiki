@@ -12,3 +12,12 @@
  | 7|Who should be able to use the machine?| Any one should be able to use it|
  | 8|Should the machine be portable or not?| Yes it should be portable|
  | 9|Overall budget of the machine?| <4000| 
+
+### Objectivies
+
+   | Objectives| Stable| Portable| Userfriendly| Automatic|Score| 
+   |-----------|-------|---------|-------------|----------|-----|
+   |**Stable**|-|1|1|1|3|
+   |**Portable**|0|-|1|1|2|
+   |**Userfriendly**|0|0|-|0|0|
+   |**Automatic**|0|0|1|-|1|
