@@ -48,6 +48,21 @@
  
  Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine that is designed should be hygiene.  Machine should be userfriendly and it is designed in such a way that it should be portable enough. The size of machine should be **2ftx2ftx2ft**. The machine is designed in such a way that it should cap for 1lit of bottle. The capping speed should not cross more than 1 minute. Total weight of the machine should not exceed more than 3kg. The overall budget of designing machine should not cross 4000Rs.
 
+### Functions:
+ 
+ |SR NO.| Function|
+ |------|---------|
+ |1| It should detect the bottle|
+ |2| It should not allow bottle to move until capped|
+ |3| Cap should get fixed correctly on bottle| 
+ |4| Cap should get seperated from machine after capping|
+ |5| After capping, machine should get ready to cap for other bottle|
+
+### Problem definition 3:
+ 
+ Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine that is designed should be hygiene.  Machine should be userfriendly and it is designed in such a way that it should be portable enough. The size of machine should be **2ftx2ftx2ft**. The machine is designed in such a way that it should cap for 1lit of bottle. The capping speed should not cross more than 1 minute. Total weight of the machine should not exceed more than 3kg. The overall budget of designing machine should not cross 4000Rs. Machine should detect the bottle at the correct time. It should not allow bottle to move until it is capped. Capping should be done correctly on bottle. After capping bottle should be seperated without messing. After the process gets completed, machine should get ready quickly to cap other bottle.  
+
+
  
 
  
