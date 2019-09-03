@@ -2,5 +2,7 @@
 
  |SR.NO| Questions| Answer| Objective| Function| Constraints|
  |-----|----------|-------|----------|---------|------------|
+ 
+ |
 
  
