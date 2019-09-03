@@ -38,8 +38,16 @@
 ### Constraints:
  |SR NO.|Constraints|
  |------|-----------|
- |1| Design of the machine should be in the size not more than 2ftx2ftx2ft|
+ |1| Design of the machine should be in the size not more than **2ftx2ftx2ft**|
  |2| Designed only for 1lit bottle|
  |3| Capping of bottle should not exceed more than a minute|
  |4| Machine should weigh less than 3kg|
  |5| budget of design should not exceed more than 4000rs|
+
+### Problem definition 2:
+ 
+ Design a stable bottle capping machine that caps bottle tightly. The machine should work automatically. The machine that is designed should be hygiene.  Machine should be userfriendly and it is designed in such a way that it should be portable enough. The size of machine should be **2ftx2ftx2ft**. The machine is designed in such a way that it should cap for 1lit of bottle. The capping speed should not cross more than 1 minute. Total weight of the machine should not exceed more than 3kg. The overall budget of designing machine should not cross 4000Rs.
+
+ 
+
+ 
