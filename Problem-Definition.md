@@ -3,7 +3,7 @@
  
  |SR NO.|QUESTIONS|ANSWERS|
  |------|---------|-------|
- | 1| Role of the machine? | TO cap the bottles tightly |  
+ | 1| Role of the machine? | To cap the bottles tightly |  
  | 2|Type of machine needed? (manual or automatic)| Automatic|
  | 3|Size of machine needed?| 2ftx2ftx2ft|
  | 4|Size of bottle to be caped| 1 lit|    
@@ -15,9 +15,11 @@
 
 ### Objectivies
 
-   | Objectives| Stable| Portable| Userfriendly| Automatic|Score| 
+   | Objectives| Stable| Portable| Userfriendly| Automatic|Rank| 
    |-----------|-------|---------|-------------|----------|-----|
    |**Stable**|-|1|1|1|3|
    |**Portable**|0|-|1|1|2|
    |**Userfriendly**|0|0|-|0|0|
    |**Automatic**|0|0|1|-|1|
+
+###  
