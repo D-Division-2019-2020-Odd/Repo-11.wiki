@@ -1,6 +1,7 @@
 # Bottle Capping Machine
 
  
+
  |SR NO.|QUESTIONS|ANSWERS|Objectives|Constraints|Functions|
  |------|---------|-------|----------|-----------|---------|
  | 1|What is the role of the machine? | To cap the bottles  | | |*|  
@@ -12,12 +13,13 @@
  | 7|Should the machine be portable or not?| Yes it should be portable|*|
  | 8|Weight of the machine?| less than 3kg| |*|
  |9|Should the machine be stable?|*|
+ |10| Should the machine cap the bottle once at a time?| |*| 
  |10|Should the machine detect bottle?|Yes| | |*|
  |11| Should the bottle get seperated from machine?|Yes| | |*|
  |12|What is the cost of the machine?| Less than 4000| |*|
  |13|Should the cap fix to bottle correctly?|Yes| | |*|
 
-### Objectivies
+### Pairwise comparison chart
 
    | Objectives| Stable| Portable| Userfriendly| Automatic|Score| 
    |-----------|-------|---------|-------------|----------|-----|
