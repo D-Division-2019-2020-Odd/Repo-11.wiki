@@ -1,4 +1,3 @@
-![kle logo](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/KLE-Tech-logo.png)
 
 
 # ENGINEERING EXPLORATION
@@ -14,8 +13,8 @@
  |-----|----|--------|-------|--------|
  |1. | Varun D |432|8884580543|desaivarun264@gmail.com|
 |2.|Dyamappa P|434|9535718328|dyamappapashupati@gmail.com|
-|3.|Vinayak   | 427 |          |                     |vinayakhanagal963@gmail.com
- |4.|Vivekanand H|416|          |  |                 
+|3.|Vinayak   | 427 | 9380679404|vinayakhanagal963@gmail.com|
+ |4.|Vivekanand H|416| 9353463553|vivek-natizen@gmail.com|
 
 ### Client
   Radhika Amashi
