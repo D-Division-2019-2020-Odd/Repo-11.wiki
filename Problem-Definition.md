@@ -1,8 +1,8 @@
 # Bottle Capping Machine
 
  
- |SR NO.|QUESTIONS|ANSWERS|
- |------|---------|-------|
+ |SR NO.|QUESTIONS|ANSWERS|Objectives|Constraints|Functions|
+ |------|---------|-------|----------|-----------|---------|
  | 1| Role of the machine? | To cap the bottles tightly |  
  | 2|Type of machine needed? (manual or automatic)| Automatic|
  | 3|Size of machine needed?| 2ftx2ftx2ft|
@@ -12,7 +12,7 @@
  | 7|Who should be able to use the machine?| Any one should be able to use it|
  | 8|Should the machine be portable or not?| Yes it should be portable|
  | 9|Weight of the machine?| less than 3kg|
- | 9|Overall budget of the machine?| <4000| 
+ |10|Overall budget of the machine?| <4000| 
 
 ### Objectivies
 
