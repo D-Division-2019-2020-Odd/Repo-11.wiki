@@ -14,11 +14,11 @@
  | 8|Weight of the machine?| less than 3kg| |*|
  |9|Should the machine be stable?|*|
  |10| Should the machine cap the bottle once at a time?| |*| 
- |10|Should the machine detect bottle?|Yes| | |*|
- |11| Should the bottle get seperated from machine?|Yes| | |*|
- |12|What is the cost of the machine?| Less than 4000| |*|
- |13|Should the cap fix to bottle correctly?|Yes| | |*|
-
+ |11|Should the machine detect bottle?|Yes| | |*|
+ |12| Should the bottle get seperated from machine?|Yes| | |*|
+ |13|What is the cost of the machine?| Less than 4000| |*|
+ |14|Should the cap fix to bottle correctly?|Yes| | |*|
+ 
 ### Pairwise comparison chart
 
    | Objectives| Stable| Portable| Userfriendly| Automatic|Score| 
