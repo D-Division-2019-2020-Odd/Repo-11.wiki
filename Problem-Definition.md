@@ -58,13 +58,12 @@
  |------|---------|
  |1| It should detect the bottle|
  |2| It should cap the botttle|
- |3| Cap should get fixed correctly on bottle| 
- |4| Cap should get seperated from machine after capping|
+ |3|It should give a indication for comfletation of capping| 
  
 
 ### Problem definition 3:
  
- Design a stable bottle capping machine that caps bottle tightly. It should work automatically. Machine should be userfriendly and it is designed in such a way that it should be portable enough. The size should be **2ftx2ftx2ft**. It is designed in such a way that it should cap for 1lit of bottle. The capping speed should not cross more than 1 minute. Total weight of the machine should not exceed more than 3kg. Cost of machine should not cross 4000Rs. Machine should detect the bottle at the correct time. It should not allow bottle to move until it is capped. Capping should be done correctly on bottle. After capping the bottle it should be seperated from the machine. 
+ Design a stable bottle capping machine that caps bottle tightly. It should work automatically. Machine should be userfriendly and it is designed in such a way that it should be portable enough. The size should be **2ftx2ftx2ft**. It is designed in such a way that it should cap for 1lit of bottle. The capping speed should not cross more than 1 minute. Total weight of the machine should not exceed more than 3kg. Cost of machine should not cross 4000Rs. Machine should detect the bottle at the correct time. It should not allow bottle to move until it is capped.It should give indication for comfletation of capping process.
 
 
  
