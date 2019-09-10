@@ -13,7 +13,7 @@
  | 7|Should the machine be portable or not?| Yes it should be portable|*|
  | 8|Weight of the machine?| less than 3kg| |*|
  |9|Should the machine be stable?|*|
- |10| how many bottles should machine cap once at a time?| |*| 
+ |10| how many bottles should machine cap once at a time?|1|*| 
  |11|Should the machine detect bottle?|Yes| | |*|
  |12| Should the bottle get seperated from machine?|Yes| | |*|
  |13|What is the cost of the machine?| Less than 4000| |*|
