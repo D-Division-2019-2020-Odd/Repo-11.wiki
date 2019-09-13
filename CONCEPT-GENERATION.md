@@ -1,6 +1,5 @@
-|SL.NO|USER INTERFACE|SYSTEM INTERFACE|
-|-----|--------------|----------------|
-|01.|electrcity|cap the bottle|
-|02.|          |              |
-|03.|          |              |
-|04.|          |              |
+|SL.NO|INPUT|OUTPUT|
+|-----|-----|------|
+|01.|Electrcity|Indication|
+|02.|Caps and Bottles|Capped Bottles|
+|03.|Codes|  - |
