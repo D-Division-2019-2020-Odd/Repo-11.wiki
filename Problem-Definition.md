@@ -58,7 +58,7 @@
  |------|---------|
  |1| It should detect the bottle|
  |2| It should cap the botttle|
- |3|It should give a indication for comfletation of capping process| 
+ |3|It should give a indication for completion of capping process| 
  
 
 ### Problem definition 3:
