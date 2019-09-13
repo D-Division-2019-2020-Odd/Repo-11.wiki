@@ -1,2 +1,3 @@
-|INPUT|OUTPUT|
-|-----|------|
+|SL.NO|USER INTERFACE|SYSTEM INTERFACE|
+|-----|--------------|----------------|
+|01.|electrcity|cap the bottle|
