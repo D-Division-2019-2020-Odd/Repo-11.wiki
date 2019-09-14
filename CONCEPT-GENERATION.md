@@ -48,4 +48,6 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |--------|------|------|------|------|
-|
+|STORING| | | | |
+|PLACING BOTTLE| | | | |
+|| 
