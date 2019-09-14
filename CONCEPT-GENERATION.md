@@ -35,6 +35,9 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 ## GLASS BOX
 
 
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/GLASS%20BOX.PNG)
+
+
 
 
 ## MORPHOLOGICAL CHART
