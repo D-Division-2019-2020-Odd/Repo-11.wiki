@@ -10,6 +10,10 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 |03.|Data (on\off of switch)|  |
 
 
+## BLACK BOX
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/BLACK%20BOX.PNG)
+
 
 
 |SR.NO|USER INTERFACE|SYSTEM INTERFACE|
