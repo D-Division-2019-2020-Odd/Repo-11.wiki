@@ -7,11 +7,8 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 |-----|-----|------|
 |01.|Electrcity|Indication|
 |02.|Caps and Bottles|Capped Bottles|
-|03.|Codes|  |
+|03.|Control unit (on\off of switch)|  |
 
-
-
-![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/Capture.PNG)
 
 
 
