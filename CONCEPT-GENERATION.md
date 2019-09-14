@@ -36,3 +36,7 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 |05|Leaving capped bottle|
 |06|Indication of completion|
 |07|Get ready to receive another bottle|
+
+## FUNCTIONAL TREE:
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-11/blob/master/Capture%202.PNG)
