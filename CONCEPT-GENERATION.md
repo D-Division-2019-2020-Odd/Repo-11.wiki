@@ -7,7 +7,7 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 |-----|-----|------|
 |01.|Electrcity|Indication|
 |02.|Caps and Bottles|Capped Bottles|
-|03.|Control unit (on\off of switch)|  |
+|03.|Data (on\off of switch)|  |
 
 
 
@@ -21,18 +21,6 @@ Design a stable bottle capping machine that caps bottle tightly. It should work 
 |05| |INDICATING THE COMPLETION|
 |06| |SEPARATING FROM CAPPED BOTTLE|
 |07|REMOVING OF BOTTLE | |
-
-
-### FUNCTIONS
-|SR.NO| FUNCTIONS|
-|-----|----------|
-|01|Receiving caps|
-|02|Holding bottle|
-|03|Sensing bottle|
-|04|Capping bottle|
-|05|Leaving capped bottle|
-|06|Indication of completion|
-|07|Get ready to receive another bottle|
 
 ## FUNCTIONAL TREE:
 
